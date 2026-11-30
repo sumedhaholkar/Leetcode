@@ -126,6 +126,7 @@ A collection of LeetCode questions !
 | [3718-smallest-missing-multiple-of-k](https://github.com/sumedhaholkar/Leetcode/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/sumedhaholkar/Leetcode/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3903-smallest-stable-index-i](https://github.com/sumedhaholkar/Leetcode/tree/main/3903-smallest-stable-index-i/) | Easy |
+| [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/sumedhaholkar/Leetcode/tree/main/3936-minimum-swaps-to-move-zeros-to-end/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -158,6 +159,7 @@ A collection of LeetCode questions !
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/sumedhaholkar/Leetcode/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [2000-reverse-prefix-of-word](https://github.com/sumedhaholkar/Leetcode/tree/master/2000-reverse-prefix-of-word) |
 | [2903-find-indices-with-index-and-value-difference-i](https://github.com/sumedhaholkar/Leetcode/tree/main/2903-find-indices-with-index-and-value-difference-i/) | Easy |
+| [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/sumedhaholkar/Leetcode/tree/main/3936-minimum-swaps-to-move-zeros-to-end/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
