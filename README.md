@@ -264,6 +264,7 @@ A collection of LeetCode questions !
 | [0620-not-boring-movies](https://github.com/sumedhaholkar/Leetcode/tree/main/0620-not-boring-movies/) | Easy |
 | [0627-swap-sex-of-employees](https://github.com/sumedhaholkar/Leetcode/tree/main/0627-swap-sex-of-employees/) | Easy |
 | [1683-invalid-tweets](https://github.com/sumedhaholkar/Leetcode/tree/main/1683-invalid-tweets/) | Easy |
+| [1693-daily-leads-and-partners](https://github.com/sumedhaholkar/Leetcode/tree/main/1693-daily-leads-and-partners/) | Easy |
 | [1757-recyclable-and-low-fat-products](https://github.com/sumedhaholkar/Leetcode/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
