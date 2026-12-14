@@ -20,6 +20,7 @@ A collection of LeetCode questions !
 | [0523-continuous-subarray-sum](https://github.com/sumedhaholkar/Leetcode/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/sumedhaholkar/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0904-fruit-into-baskets](https://github.com/sumedhaholkar/Leetcode/tree/main/0904-fruit-into-baskets/) | Medium |
+| [0974-subarray-sums-divisible-by-k](https://github.com/sumedhaholkar/Leetcode/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/sumedhaholkar/Leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [1695-maximum-erasure-value](https://github.com/sumedhaholkar/Leetcode/tree/main/1695-maximum-erasure-value/) | Medium |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/sumedhaholkar/Leetcode/tree/main/1781-sum-of-beauty-of-all-substrings/) | Medium |
@@ -113,6 +114,7 @@ A collection of LeetCode questions !
 | [0735-asteroid-collision](https://github.com/sumedhaholkar/Leetcode/tree/main/0735-asteroid-collision/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/sumedhaholkar/Leetcode/tree/master/0875-koko-eating-bananas) |
 | [0904-fruit-into-baskets](https://github.com/sumedhaholkar/Leetcode/tree/main/0904-fruit-into-baskets/) | Medium |
+| [0974-subarray-sums-divisible-by-k](https://github.com/sumedhaholkar/Leetcode/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [1051-height-checker](https://github.com/sumedhaholkar/Leetcode/tree/main/1051-height-checker/) | Easy |
 | [1331-rank-transform-of-an-array](https://github.com/sumedhaholkar/Leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/sumedhaholkar/Leetcode/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
@@ -265,6 +267,7 @@ A collection of LeetCode questions !
 | [0523-continuous-subarray-sum](https://github.com/sumedhaholkar/Leetcode/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/sumedhaholkar/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/sumedhaholkar/Leetcode/tree/main/0724-find-pivot-index/) | Easy |
+| [0974-subarray-sums-divisible-by-k](https://github.com/sumedhaholkar/Leetcode/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [1208-get-equal-substrings-within-budget](https://github.com/sumedhaholkar/Leetcode/tree/main/1208-get-equal-substrings-within-budget/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/sumedhaholkar/Leetcode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [2256-minimum-average-difference](https://github.com/sumedhaholkar/Leetcode/tree/main/2256-minimum-average-difference/) | Medium |
