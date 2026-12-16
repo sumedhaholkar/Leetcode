@@ -226,6 +226,7 @@ A collection of LeetCode questions !
 | [0628-maximum-product-of-three-numbers](https://github.com/sumedhaholkar/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [1323-maximum-69-number](https://github.com/sumedhaholkar/Leetcode/tree/main/1323-maximum-69-number/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/sumedhaholkar/Leetcode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
+| [1922-count-good-numbers](https://github.com/sumedhaholkar/Leetcode/tree/main/1922-count-good-numbers/) | Medium |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/sumedhaholkar/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/sumedhaholkar/Leetcode/tree/main/2180-count-integers-with-even-digit-sum/) | Easy |
 | [2729-check-if-the-number-is-fascinating](https://github.com/sumedhaholkar/Leetcode/tree/main/2729-check-if-the-number-is-fascinating/) | Easy |
@@ -360,6 +361,7 @@ A collection of LeetCode questions !
 | [0002-add-two-numbers](https://github.com/sumedhaholkar/Leetcode/tree/main/0002-add-two-numbers/) | Medium |
 | [0050-powx-n](https://github.com/sumedhaholkar/Leetcode/tree/main/0050-powx-n/) | Medium |
 | [0231-power-of-two](https://github.com/sumedhaholkar/Leetcode/tree/main/0231-power-of-two/) | Easy |
+| [1922-count-good-numbers](https://github.com/sumedhaholkar/Leetcode/tree/main/1922-count-good-numbers/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
